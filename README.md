@@ -1,12 +1,5 @@
 # VIDEO DESCRIBE CLIENT
 
-## DEMO
-
-
-https://github.com/user-attachments/assets/2cd61ca1-6f91-425a-8178-c8283d52a1d2
-
-
-
 ## Summary
 
 This is a java project that uses various open source tools (yt-dlp, ffmpeg, stable-diffusion-ui:interrogator, NeMo, ollama) to create a summary of a video on the internet.
